@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rotaract Club of Agni College of Technology | RID 3234</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@700;800&display=swap" rel="stylesheet"><style>
+:root{--blue:#c4105f;--deep:#4f0a2a;--gold:#ffd23f;--tint:#fff8e1;--text:#2d1420;--mute:#6f5560;--line:#f4dfa6}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}body{font:1rem/1.65 Inter,system-ui,sans-serif;color:var(--text);background:#fff}
+a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;text-align:left}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.15;letter-spacing:-.02em}h2{font-size:clamp(1.8rem,4vw,2.8rem);max-width:18em}h3{font-size:1.15rem}
+.wrap{max-width:1180px;margin:auto;padding-inline:clamp(18px,4vw,40px)}section{padding-block:clamp(56px,8vw,104px)}.soft{background:var(--tint)}
+.lead{color:var(--mute);max-width:42em;margin-top:12px}.grid{display:grid;gap:20px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.box p{color:var(--mute);margin-top:6px}
+nav{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:72px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;line-height:1.2}.brand img{width:44px;height:44px;border-radius:50%}.brand small{display:block;color:var(--mute);font-weight:400}
+#menu{display:flex;gap:24px;align-items:center;font-weight:600}#burger{display:none;font-size:26px;width:44px;height:44px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--blue);color:#fff;font-weight:700}.btn.gold{background:var(--gold);color:var(--deep)}.btn.line{background:none;border:1.5px solid currentColor}
+.hero{background:linear-gradient(135deg,#d41367,#8c0c45);color:#fff}.hero .wrap{display:grid;gap:40px;align-items:center}
+h1{font-size:clamp(2.1rem,5.5vw,4rem)}.tagline{font-size:1.5rem;color:var(--gold);font-weight:700;margin-top:14px}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:36px}.stats li{border:1px solid #ffffff40;border-radius:16px;padding:14px}.stats b{display:block;font-size:1.8rem}
+.crest{background:#fff;color:var(--text);border-radius:28px;padding:32px;text-align:center}.crest img{width:min(220px,70%);margin:auto;display:block;border-radius:50%}
+.face{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;margin-bottom:14px}.role{color:var(--blue);font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.tabs button{padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:600}.tabs [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}.in{display:flex;flex-direction:column;gap:6px;padding:20px;flex:1}.tag,.more{color:var(--blue);font-weight:700}.fig{color:var(--mute)}.more{margin-top:auto}
+.ph{position:relative;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;background:var(--line);color:var(--mute);font-size:.8rem}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ph.ok figcaption{display:none}.ph.logo{aspect-ratio:3/1;background:#fff}.ph.logo img{object-fit:contain;padding:10px}
+dialog{margin:auto;border:0;border-radius:20px;width:min(760px,94%);max-height:90dvh;padding:28px;color:var(--text)}dialog::backdrop{background:#2d0618cc}.x{float:right;font-size:30px;width:44px;height:44px}dialog dt{font-weight:700;color:var(--blue);margin-top:16px}.dlg h3{font-size:1.6rem;margin:6px 0 12px}.shots{display:grid;gap:8px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+form{display:grid;gap:14px;align-content:start}label{display:grid;gap:4px;font-weight:600}input,textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:12px}
+details{border-bottom:1px solid var(--line);padding-block:14px}summary{cursor:pointer;font-weight:700}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));align-items:start}
+footer{background:var(--deep);color:#ffe3ee;padding-block:56px}footer h3{color:#fff;margin-bottom:8px}footer a{overflow-wrap:anywhere}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.6fr 1fr}}
+@media(max-width:900px){#burger{display:block}#menu{display:none;position:absolute;inset:100% 0 auto;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 24px;border-bottom:1px solid var(--line)}#menu.open{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div class="wrap"><a class="brand" href="#home"><img src="rotaract-logo.jpg" alt=""><span>Rotaract Agni<small>RID 3234</small></span></a><button id="burger" aria-label="Menu" aria-expanded="false">☰</button><div id="menu"><a href="#about">About</a><a href="#leadership">Leadership</a><a href="#board">Board</a><a href="#projects">Projects</a><a href="#join">Join us</a><a href="#contact">Contact</a></div></div></nav>
+<main>
+<section class="hero" id="home"><div class="wrap"><div><p>Rotary International District 3234</p><h1>Rotaract Club of Agni College of Technology</h1><p class="tagline">Service Above Self</p><p>Create Lasting Impact. Students who turn evenings and weekends into service, learning and fellowship.</p>
+<div class="cta"><a class="btn gold" href="#join">Join us</a><a class="btn line" href="#projects">Explore our projects</a><a class="btn line" href="#contact">Contact us</a></div>
+<ul class="stats"><li><b>17</b>projects in 2026–27</li><li><b>11</b>organised by us</li><li><b>2,800</b>students screened (approx.)</li><li><b>1,700</b>participants at FIZZ, which we supported</li></ul></div>
+<div class="crest"><img src="rotaract-logo.jpg" alt="Club logo"><h3>Chartered in 2026</h3><p>Sponsored by the Rotary Club of Chennai Legends</p></div></div></section>
+<section id="about"><div class="wrap"><h2>Fellowship with a job to do</h2><p class="lead">It began on 12 July 2026 at an orientation with six other clubs. By 29 November we had run or joined 17 projects, screened about 2,800 students and taken Diwali gifts to five care homes.</p>
+<div class="grid"><div class="box"><h3>Club service</h3><p>Orientations, installations and the fellowship that holds us together.</p></div><div class="box"><h3>Community service</h3><p>Blood drives, medical screening, Diwali visits and campus drives.</p></div><div class="box"><h3>Professional service</h3><p>Workshops on networking, freelancing and skills that carry past college.</p></div><div class="box"><h3>International service</h3><p>Friendships and joint work with Rotaractors beyond our own district.</p></div></div>
+<div class="grid two"><div class="box"><h3>Our mission</h3><p>To empower the students of Agni College of Technology to become visionary leaders through impactful community service, professional development, and unwavering fellowship.</p></div><div class="box"><h3>Our vision</h3><p>To foster a dynamic campus culture where every Agni student evolves into a responsible global citizen, leading sustainable initiatives that create lasting positive change.</p></div></div></div></section>
+<section class="soft" id="leadership"><div class="wrap"><h2>Our leadership</h2><div class="grid" id="lead"></div></div></section>
+<section id="board"><div class="wrap"><h2>Board of officials 2026–27</h2><div class="tabs" id="tabs"></div><div class="grid" id="people"></div></div></section>
+<section class="soft" id="projects"><div class="wrap"><h2>Our projects</h2><p class="lead">Select a project to see who ran it and what it achieved.</p>
+<div class="tabs" id="filters"><button data-f="all" aria-pressed="true">All 17</button><button data-f="org" aria-pressed="false">Organised by us 11</button><button data-f="join" aria-pressed="false">Joined or co-hosted 6</button></div><div class="grid" id="pgrid"></div></div></section>
+<section id="gallery"><div class="wrap"><h2>Gallery</h2><div class="grid" id="gal"></div></div></section>
+<section class="soft" id="join"><div class="wrap"><h2>Join Rotaract Agni</h2><div class="grid"><div class="box"><h3>1. Meet the club</h3><p>Join a Wednesday 7 PM meeting or turn up to a project.</p></div><div class="box"><h3>2. Say yes</h3><p>Pick a team and a weekend project that fits you.</p></div><div class="box"><h3>3. Get inducted</h3><p>Inductions run in February and September.</p></div></div>
+<div class="grid two"><form class="box" data-subject="Membership application"><h3>Membership application</h3><label>Your name<input name="Name" required></label><label>Email<input name="Email" type="email" required></label><label>Department and year<input name="Department" required></label><label>Phone<input name="Phone" type="tel" required></label><label>Why do you want to join?<textarea name="Reason" rows="4"></textarea></label><button class="btn">Open email to send</button></form>
+<div><h3>Common questions</h3><details><summary>When does the club meet?</summary><p>Wednesdays at 7 PM.</p></details><details><summary>When are inductions?</summary><p>In February and September.</p></details><details><summary>Who sponsors the club?</summary><p>The Rotary Club of Chennai Legends, our sponsor and mentor.</p></details></div></div></div></section>
+<section id="contact"><div class="wrap"><h2>Contact us</h2><div class="grid two"><div class="box"><h3>Reach us directly</h3><p><a href="mailto:rotaractclubofact@gmail.com">rotaractclubofact@gmail.com</a><br><a href="tel:+916374296043">+91 63742 96043</a><br><a href="tel:+919344531196">+91 93445 31196</a><br><a href="https://www.instagram.com/rac_agni?igsh=OG9majNwYXB0b3Jq" target="_blank" rel="noopener">Instagram: @rac_agni</a></p><p>Agni College of Technology, Old Mahabalipuram Road, Thazhambur, Chennai 600130</p><p><a class="role" href="https://www.google.com/maps/search/?api=1&query=Agni+College+of+Technology+Thazhambur" target="_blank" rel="noopener">Open in Maps</a></p></div><form class="box" data-subject="Send us a message"><h3>Send us a message</h3><label>Your name<input name="Name" required></label><label>Email<input name="Email" type="email" required></label><label>Message<textarea name="Message" rows="4" required></textarea></label><button class="btn">Open email to send</button></form></div></div></section>
+<section class="soft"><div class="wrap"><h2>Our parent club: Rotary Club of Chennai Legends</h2><div class="grid" id="logos"></div><div class="grid" id="pics"></div></div></section>
+</main>
+<footer><div class="wrap grid" style="margin-top:0"><div><h3>Rotaract Agni</h3><p>Rotaract Club of Agni College of Technology, Group 4, Rotaract District 3234</p></div><div><h3>Explore</h3><p style="display:grid"><a href="#about">About</a><a href="#leadership">Leadership</a><a href="#board">Board</a><a href="#projects">Projects</a><a href="#join">Join us</a><a href="#contact">Contact</a></p></div><div><h3>Get in touch</h3><p><a href="mailto:rotaractclubofact@gmail.com">rotaractclubofact@gmail.com</a><br><a href="tel:+916374296043">+91 63742 96043</a><br><a href="tel:+919344531196">+91 93445 31196</a><br><a href="https://www.instagram.com/rac_agni?igsh=OG9majNwYXB0b3Jq" target="_blank" rel="noopener">Instagram: @rac_agni</a></p></div></div><p class="wrap">© 2026 Rotaract Club of Agni College of Technology</p></footer>
+<dialog id="dlg" aria-label="Project details"></dialog>
+<script>
+(function(){
+var US='Rotaract Club of Agni College of Technology';
+/* [key, name, date, month, avenue, role, organiser, hosts, impact, description] */
+var P=[
+['nyra','NYRA – Club Orientation','12 Jul 2026','July','Orientation','Collaborating club','Rotaract Club of Chennai Legends','Joined by the Rotaract Clubs of Chennai Premier, Chennai Genesis, Loyola, Saveetha School of Management and WCC. Speakers: Rtr. Gobinath and Rtr. PP. PHF. Yashini Raja. Our co-chairperson: Rtr. Vidhya.','Seven Rotaract clubs together. New members gained clear awareness of Rotaract’s purpose and avenues, new friendships and a base for inter-club collaboration.','The club orientation for newly joined Rotaractors and college students at Dr. M.G.R. Janaki College, with sessions on the basics and avenues of Rotaract.'],
+['aran','ARAN – Installation Ceremony','1 Aug 2026','August','Club service','Organiser',US,'Chief Guest: Dean Dr. A. Kalaimurgan. Held in the Seminar Hall, Agni College of Technology.','37 members attended. The new Charter Board was installed and the 2026–27 Rotaract year formally began.','The formal installation of the new Charter Board under the theme “Legacy Begins Here”.'],
+['no_drug_awareness','No Drug Awareness Campaign','7 Aug 2026','August','Community service','Organiser',US,'Green Rotaractors presented the charts and displays. Local police personnel attended and appreciated the effort.','A campus-wide campaign. Students were encouraged to make healthier choices and push for a drug-free campus.','A campus-wide march under the line “Awareness Begins With Us”, ending at the Central Entrance.'],
+['begin_workshop','Begin Workshop','27–28 Aug 2026','August','Workshop','Organiser',US,'Chairperson: Rtr. Vishnu Karnan. Speakers: Rtr. Madhesh Ravi, Rtr. Aaruhya Kumar, Rtr. Yogeshwaran B, Rtr. Rahav S and Rtr. Sadhana M.','About 700 students reached over two days, with awareness of Rotaract, hackathons, placements and project-based learning.','A two-day workshop on opportunities within and beyond the curriculum, from Rotaract and community service to hackathons and placements.'],
+['fizz','FIZZ – Culturals for a Cause','31 Aug 2026','August','Club and community service','Supporting club','Rotaract Club of Madras, sponsored by the Rotary Club of Madras','One of 14 co-host clubs, including Jeppiaar Engineering College, Women’s Christian College, Loyola College and VMRF. Venue: Santhome Matriculation Higher Secondary School.','1,700 participants, 60+ beneficiaries of Wheels of Love wheelchair donations, and a net income of ₹4,50,000.','An inter-collegiate cultural evening of competitions and performances in support of Wheels of Love.'],
+['blood_bank','Blood Bank – Blood Donation Camp','6 Sep 2026','September','Community service','Co-host','Rotaract Club of Madras Millennia, sponsored by the Rotary Club of Chennai Hallmark','Twelve clubs including Madras Gold Coast, Madras Steps, Chennai Premier and Chennai Bullionaires. We were represented by Rtr. Madhesh Ravi.','Twelve Rotaract clubs of District 3234 united for one life-saving cause and wider awareness of voluntary blood donation.','A district-level voluntary blood donation camp at Rosily Higher Secondary School, Chitlapakkam.'],
+['medical_screening','Medical Screening Camp','5–9 Oct 2026','October','Community service','Organiser',US,'Held on the Agni College of Technology campus for students of years 1 to 4.','About 2,800 students screened. Potential health concerns were identified early through screening and doctor assessment.','Five days of check-ups: height and weight, blood pressure, blood sugar, eye and ear screening, and doctor consultation.'],
+['all_is_well','All Is Well','14 Oct 2026','October','Mental health','Collaborating club','Rotaract Club of Chennai Legends','With the Rotaract Club of AM Jain College Shift II. Speaker: Rtr. Pretthe U. Our co-chairperson: Rtr. Sri Durga.','50 participants online, and an open conversation that mental health deserves attention, free of stigma.','An online session, “Your 20’s, Your Peace”, on managing stress and anxiety with a step-by-step framework.'],
+['hug_ryla','HUG RYLA 6.0','24–25 Oct 2026','October','Leadership','Co-host','Rotaract Club of Ambattur','Co-hosted with the Rotaract Club of Hindustan College of Arts and Science. Our co-chairman: Rtr. P Nethan Reddy. Venue: Hindustan College, Kelambakkam.','50 Rylarians from Chennai, Tiruppur and Dindigul gained stronger teamwork, decision-making and project-planning skills.','A two-day residential leadership conclave with a keynote panel, project planning workshop, TED Talk and the reflective “THE HUG” session.'],
+['network_effect','The Network Effect','31 Oct 2026','October','Professional service','Co-host','Rotaract Club of SRM Easwari with our club','Chairperson: Rtr. Mohamed Fahad. Co-chairpersons: Rtr. Kaviya and Rtr. Madhesh Ravi.','100 participants (10 from our club, 90 from other clubs) and 10 man-hours, at no cost.','An online session on building meaningful connections and sharing ideas and opportunities through networking.'],
+['anbin_sirippu','Anbin Sirippu','5–6 Nov 2026','November','Community service','Organiser',US+', sponsored by the Rotary Club of Chennai Legends','Chairperson: Rtr. Prajeevan. Project Secretary: Rtr. Sadhana. Supported by Green Rotaractors.','About 250 people across five institutions, with 15 volunteers on day one and 13 on day two.','Diwali-season visits to Annai Illam, Cheshire Home, Sakthi Adhavargal Illam, Anna Theresa Foundation and The Young Development Home, with gifts, snacks and games.'],
+['c2c','C2C – Campus Cleaning Drive','16 Nov 2026','November','Environment','Organiser',US,'Chairperson: Nitheeshwar. Rotaract members and student volunteers.','Scattered plastic waste collected, cleaner campus areas and greater environmental awareness among volunteers.','A Clean and Green Campus drive covering walkways, parking areas, bus surroundings and common areas.'],
+['stepin','StepIn – Green Rotaractors Orientation','20 Nov 2026','November','Orientation','Organiser',US,'Speakers: Rtn. Kumar Rajendiran (Rotary Club of Chennai Legends) and Rtr. Deepak R (Rotaract Club of Ambattur).','70 participants gained a foundation in Rotary, Rotaract, CSR and project planning.','An orientation for Green Rotaractors on the Rotary–Rotaract relationship, CSR projects and planning impactful projects.'],
+['connecting_dots','The Connecting Dots','25 Nov 2026','November','Fellowship','Organiser',US+', sponsored by the Rotary Club of Chennai Legends','Facilitator: Rtr. Sri Durga K, who also shared the Rotaract journey of Rtn. Mudharanandham.','34 Rotaractors, especially new members, built confidence and stronger friendships.','An online ice-breaker with one message: make sure nobody feels like a stranger.'],
+['freelancing_101','Freelancing 101','27 Nov 2026','November','Professional service','Organiser',US+', sponsored by the Rotary Club of Chennai Legends','Speaker: Rtr. Kulothungan, Professional Services Director. Host: Rtr. Balaji Kolla.','23 students and Rotaractors learned to identify skills they can offer and how to verify clients and set payment terms.','An online workshop on what freelancing is, where to find clients and a five-step guide to a first client.'],
+['flashback_fiesta','Flashback Fiesta','28 Nov 2026','November','Fellowship','Organiser',US+', sponsored by the Rotary Club of Chennai Legends','Speaker and host: Rtr. Vidhya, Club Service Director.','A stronger sense of belonging and friendship among members. Attendance was not recorded.','An online memory-sharing meet of childhood stories and funny moments.'],
+['lol_ryla','LoL – RYLA 2.0','29 Nov 2026','November','Fellowship and service','Organiser',US+' with Chennai Legends','12 co-hosting clubs. Chairperson: Rahav Sundarvel. Special Guest: Kutty Gopi.','Thirteen clubs collaborated, and registration contributions will buy toys for children in an orphanage by the end of December 2026.','A one-day youth event with a presidential colouring activity, games, tote bag painting and a DJ session.']
+];
+var SHOTS=3;
+function slot(k,alt,x,src){return '<figure class="ph'+(x||'')+'" data-key="'+k+'" data-alt="'+alt+'"'+(src?' data-src="'+src+'"':'')+'><figcaption>'+k+'</figcaption></figure>'}
+function load(f){
+  if(f.dataset.done)return;f.dataset.done=1;
+  var k=f.dataset.key,c=[];if(f.dataset.src)c.push(f.dataset.src);
+  ['jpg','png','webp'].forEach(function(x){c.push('images/'+k+'.'+x)});
+  (function t(i){if(i>=c.length)return;var im=new Image();im.onload=function(){im.alt=f.dataset.alt;f.classList.add('ok');f.insertBefore(im,f.firstChild)};im.onerror=function(){t(i+1)};im.src=c[i]})(0);
+}
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){load(x.target);io.unobserve(x.target)}})},{rootMargin:'400px'}):null;
+function watch(r){r.querySelectorAll('.ph').forEach(function(f){io?io.observe(f):load(f)})}
+
+/* Project cards */
+var g=document.getElementById('pgrid');
+g.innerHTML=P.map(function(p,i){
+  return '<button class="card" data-i="'+i+'" data-t="'+(p[5]==='Organiser'?'org':'join')+'">'+slot(p[0]+'_1',p[1])+
+  '<span class="in"><span class="tag">'+p[4]+'</span><h3>'+p[1]+'</h3><span class="fig">'+p[2]+' · '+p[5]+'</span><span class="more">View details →</span></span></button>';
+}).join('');
+document.getElementById('filters').addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  g.querySelectorAll('.card').forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.t!==b.dataset.f});
+});
+
+/* Detail pop-up */
+var d=document.getElementById('dlg');
+g.addEventListener('click',function(e){
+  var c=e.target.closest('.card');if(!c)return;
+  var p=P[c.dataset.i],s='';for(var i=1;i<=SHOTS;i++)s+=slot(p[0]+'_'+i,p[1]);
+  d.innerHTML='<button class="x" aria-label="Close" data-x>×</button><div class="dlg"><time>'+p[2]+' · '+p[4]+'</time><h3>'+p[1]+'</h3><p>'+p[9]+'</p>'+
+  '<dl class="dl"><div><dt>Organised by</dt><dd>'+p[6]+'</dd></div><div><dt>Our club’s role</dt><dd>'+p[5]+'</dd></div><div><dt>Hosts and partners</dt><dd>'+p[7]+'</dd></div><div><dt>Impact created</dt><dd>'+p[8]+'</dd></div></dl>'+
+  '<div class="shots">'+s+'</div></div>';
+  d.querySelectorAll('.ph').forEach(load);
+  d.showModal();d.scrollTop=0;document.body.classList.add('lock');
+});
+d.addEventListener('click',function(e){if(e.target===d||e.target.hasAttribute('data-x'))d.close()});
+d.addEventListener('close',function(){document.body.classList.remove('lock')});
+
+
+function $(i){return document.getElementById(i)}
+function person(m){var n=m[0].replace(/^(Rtr\.|Dr\.)\s*/,'').replace(/^S\. /,'');return '<div class="box"><span class="face">'+n.split(' ').map(function(w){return w[0]}).slice(0,2).join('')+'</span><h3>'+m[0]+'</h3><p class="role">'+m[1]+'</p></div>'}
+$('lead').innerHTML=[['Rtr. Madhesh Ravi','President'],['Rtr. Aaruhya Kumar','Secretary'],['Dr. Srinivasan Alavandar','Principal'],['Dr. S. Sundaramoorthy','Faculty Coordinator']].map(person).join('');
+var B={'Office bearers':'Yogeshwaran:Vice President,Sadhana:Joint Secretary,Mahalakshmi A:Treasurer,Rahav:PRO,Vishnu Karnan:Chief Sergeant-at-Arms,Santhosh:Deputy Sergeant-at-Arms',
+'Directors':'Vidhya:Club Service,Prajeevan:Community Service,Nethan Reddy:International Service,Kulothungan:Professional Service,Mukesh:Blood Bank,Maghalakshmi P:Creative Team,Tamizharasu K:Editorial Team',
+'Team members':'Harish:Club Service,Sherin Gritto:Community Service,Manju Shri:International Service,Balaji:Professional Service,Kanha Muduli:Blood Bank,Sri Durga:Creative Team,Tinu Aakash:Editorial Team,Narendhiran:Editorial Team,Sudharsan S:Editorial Team'};
+function list(k){return B[k].split(',').map(function(s){var a=s.split(':');return ['Rtr. '+a[0],a[1]]})}
+function show(k){var l=k==='All'?Object.keys(B).reduce(function(a,x){return a.concat(list(x))},[]):list(k);$('people').innerHTML=l.map(person).join('');$('tabs').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k)})}
+$('tabs').innerHTML=['All'].concat(Object.keys(B)).map(function(k){return '<button data-k="'+k+'">'+k+'</button>'}).join('');
+$('tabs').onclick=function(e){if(e.target.dataset.k)show(e.target.dataset.k)};show('All');
+var gl='';for(var i=1;i<=8;i++)gl+=slot('gallery_'+i,'Club moment');$('gal').innerHTML=gl;
+$('logos').innerHTML=slot('parent_logo_1','Rotary logo',' logo','rotary-logo.png')+slot('parent_logo_2','District 3234 logos',' logo','district-banners-combined.png');
+$('pics').innerHTML=slot('parent_1','Parent club')+slot('parent_2','Parent club')+slot('parent_3','Parent club');
+watch(document);
+var m=$('menu'),bg=$('burger');bg.onclick=function(){bg.setAttribute('aria-expanded',m.classList.toggle('open'))};m.onclick=function(e){if(e.target.tagName==='A'){m.classList.remove('open');bg.setAttribute('aria-expanded',false)}};
+document.querySelectorAll('form').forEach(function(f){f.onsubmit=function(e){e.preventDefault();var t='';new FormData(f).forEach(function(v,k){t+=k+': '+v+'\n'});location.href='mailto:rotaractclubofact@gmail.com?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(t)}});
+})();
+</script></body></html>
